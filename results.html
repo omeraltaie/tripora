@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tripora - نتائج البحث</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fa;
+            color: #172033;
+        }
+
+        header {
+            background: white;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #075985;
+        }
+
+        nav a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: #333;
+        }
+
+        .search-summary {
+            background: #0f3d5e;
+            color: white;
+            padding: 35px 7%;
+        }
+
+        .search-summary h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .search-summary p {
+            font-size: 17px;
+        }
+
+        .container {
+            width: 86%;
+            margin: 35px auto;
+        }
+
+        .layout {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 25px;
+        }
+
+        .filters {
+            background: white;
+            padding: 22px;
+            border-radius: 15px;
+            height: fit-content;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+        }
+
+        .filters h3 {
+            margin-bottom: 20px;
+        }
+
+        .filters label {
+            display: block;
+            margin: 15px 0;
+        }
+
+        .results {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .offer {
+            background: white;
+            padding: 25px;
+            border-radius: 18px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+        }
+
+        .badge {
+            display: inline-block;
+            background: #e0f2fe;
+            color: #075985;
+            padding: 7px 11px;
+            border-radius: 8px;
+            font-size: 13px;
+            margin-bottom: 10px;
+        }
+
+        .offer h2 {
+            margin-bottom: 12px;
+        }
+
+        .details {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .price {
+            font-size: 27px;
+            font-weight: bold;
+            color: #075985;
+            margin: 15px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #f59e0b;
+            color: white;
+            text-decoration: none;
+            padding: 13px 24px;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #d97706;
+        }
+
+        @media (max-width: 800px) {
+            .layout {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                display: none;
+            }
+
+            .container {
+                width: 92%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">TRIPORA</div>
+
+    <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="results.html">الرحلات</a>
+        <a href="#">الفنادق</a>
+        <a href="#">الوجهات</a>
+        <a href="#">EN</a>
+        <a href="#">SV</a>
+    </nav>
+
+</header>
+
+<section class="search-summary">
+
+    <h1 id="search-title">نتائج البحث</h1>
+
+    <p id="search-info">
+        العروض المتاحة لرحلتك
+    </p>
+
+</section>
+
+<div class="container">
+
+    <div class="layout">
+
+        <aside class="filters">
+
+            <h3>تصفية النتائج</h3>
+
+            <label>
+                <input type="checkbox">
+                شامل الإفطار
+            </label>
+
+            <label>
+                <input type="checkbox">
+                All Inclusive
+            </label>
+
+            <label>
+                <input type="checkbox">
+                فندق 4 نجوم
+            </label>
+
+            <label>
+                <input type="checkbox">
+                فندق 5 نجوم
+            </label>
+
+            <label>
+                <input type="checkbox">
+                رحلة مباشرة
+            </label>
+
+            <label>
+                <input type="checkbox">
+                مسبح
+            </label>
+
+        </aside>
+
+        <main class="results">
+
+            <div class="offer">
+
+                <span class="badge">أفضل سعر</span>
+
+                <h2>عرض سفر مميز</h2>
+
+                <p class="details">
+                    7 ليالي · شخصان · فندق 4 نجوم · شامل الإفطار
+                </p>
+
+                <p class="details">
+                    ✈️ رحلة مباشرة · 🏨 قريب من الشاطئ
+                </p>
+
+                <div class="price">
+                    699 € للشخص
+                </div>
+
+                <p class="details">
+                    مقدم العرض: Travel Partner
+                </p>
+
+                <a id="offer-link-1" class="btn" href="offer.html">
+                    عرض الصفقة
+                </a>
+
+            </div>
+
+            <div class="offer">
+
+                <span class="badge">الأكثر شعبية</span>
+
+                <h2>عرض Apollo</h2>
+
+                <p class="details">
+                    7 ليالي · شخصان · فندق 4 نجوم · نصف إقامة
+                </p>
+
+                <p class="details">
+                    ✈️ رحلة مباشرة · 🏊 مسبح · ⭐ تقييم ممتاز
+                </p>
+
+                <div class="price">
+                    749 € للشخص
+                </div>
+
+                <p class="details">
+                    مقدم العرض: Apollo
+                </p>
+
+                <a id="offer-link-2" class="btn" href="offer.html">
+                    عرض الصفقة
+                </a>
+
+            </div>
+
+            <div class="offer">
+
+                <span class="badge">قيمة ممتازة</span>
+
+                <h2>عرض TUI</h2>
+
+                <p class="details">
+                    7 ليالي · شخصان · فندق 5 نجوم · All Inclusive
+                </p>
+
+                <p class="details">
+                    ✈️ رحلة مباشرة · 🏖️ على البحر · ⭐ 4.7
+                </p>
+
+                <div class="price">
+                    799 € للشخص
+                </div>
+
+                <p class="details">
+                    مقدم العرض: TUI
+                </p>
+
+                <a id="offer-link-3" class="btn" href="offer.html">
+                    عرض الصفقة
+                </a>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</div>
+
+<script>
+
+    const params = new URLSearchParams(window.location.search);
+
+    const from = params.get("from") || "Malmö";
+    const to = params.get("to") || "Antalya";
+    const departure = params.get("departure") || "";
+    const returnDate = params.get("returnDate") || "";
+
+    document.getElementById("search-title").textContent =
+        from + " → " + to;
+
+    let infoText =
+        "العروض المتاحة لرحلتك من " + from + " إلى " + to;
+
+    if (departure && returnDate) {
+        infoText += " · " + departure + " → " + returnDate;
+    }
+
+    document.getElementById("search-info").textContent =
+        infoText;
+
+    const offerUrl =
+        "offer.html?from=" + encodeURIComponent(from) +
+        "&to=" + encodeURIComponent(to) +
+        "&departure=" + encodeURIComponent(departure) +
+        "&returnDate=" + encodeURIComponent(returnDate);
+
+    document.getElementById("offer-link-1").href = offerUrl;
+    document.getElementById("offer-link-2").href = offerUrl;
+    document.getElementById("offer-link-3").href = offerUrl;
+
+</script>
+
+</body>
+</html>

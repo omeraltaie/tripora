@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tripora - تفاصيل العرض</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fa;
+            color: #172033;
+        }
+
+        header {
+            background: white;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #075985;
+        }
+
+        nav a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: #333;
+        }
+
+        .hero {
+            background:
+                linear-gradient(rgba(0, 40, 70, 0.50), rgba(0, 40, 70, 0.50)),
+                url("https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1800&q=80");
+            background-size: cover;
+            background-position: center;
+            min-height: 360px;
+            padding: 80px 7%;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 46px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        .container {
+            width: 86%;
+            margin: 35px auto;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #075985;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 18px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+        }
+
+        .card h2 {
+            margin-bottom: 20px;
+        }
+
+        .info {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .info-box {
+            background: #f5f7fa;
+            padding: 18px;
+            border-radius: 12px;
+        }
+
+        .info-box strong {
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .price {
+            font-size: 34px;
+            font-weight: bold;
+            color: #075985;
+            margin: 20px 0;
+        }
+
+        .note {
+            color: #666;
+            line-height: 1.9;
+        }
+
+        .book-btn {
+            display: block;
+            width: 100%;
+            background: #f59e0b;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 12px;
+            padding: 16px;
+            font-size: 18px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .book-btn:hover {
+            background: #d97706;
+        }
+
+        footer {
+            margin-top: 50px;
+            background: #102a43;
+            color: white;
+            text-align: center;
+            padding: 35px;
+        }
+
+        @media (max-width: 800px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .info {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">TRIPORA</div>
+
+    <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="results.html">النتائج</a>
+        <a href="#">الفنادق</a>
+        <a href="#">الوجهات</a>
+        <a href="#">EN</a>
+        <a href="#">SV</a>
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <h1 id="destination-title">Malmö → Antalya</h1>
+
+    <p id="hero-info">
+        عرض سفر مميز
+    </p>
+
+</section>
+
+<div class="container">
+
+    <a class="back-btn" href="results.html">
+        ← العودة إلى نتائج البحث
+    </a>
+
+    <div class="grid">
+
+        <div class="card">
+
+            <h2>تفاصيل الرحلة</h2>
+
+            <div class="info">
+
+                <div class="info-box">
+                    <strong>✈️ المغادرة</strong>
+                    <span id="from-city">Malmö</span>
+                </div>
+
+                <div class="info-box">
+                    <strong>📍 الوجهة</strong>
+                    <span id="to-city">Antalya</span>
+                </div>
+
+                <div class="info-box">
+                    <strong>📅 تاريخ المغادرة</strong>
+                    <span id="departure-date">غير محدد</span>
+                </div>
+
+                <div class="info-box">
+                    <strong>📅 تاريخ العودة</strong>
+                    <span id="return-date">غير محدد</span>
+                </div>
+
+                <div class="info-box">
+                    <strong>👥 المسافرون</strong>
+                    شخصان
+                </div>
+
+                <div class="info-box">
+                    <strong>🏨 الفندق</strong>
+                    فندق 4 نجوم
+                </div>
+
+            </div>
+
+            <h2 style="margin-top: 30px;">
+                معلومات إضافية
+            </h2>
+
+            <p class="note">
+                هذا العرض تجريبي في النسخة الأولى من Tripora.
+                لاحقًا سيتم ربطه ببيانات حقيقية من مزودي السفر.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h2>سعر العرض</h2>
+
+            <div class="price">
+                699 € للشخص
+            </div>
+
+            <p class="note" style="margin-bottom: 20px;">
+                السعر قد يتغير حسب التوافر وقت الحجز.
+            </p>
+
+            <a
+                class="book-btn"
+                href="https://example.com"
+                target="_blank"
+                rel="noopener noreferrer">
+                احجز العرض
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Tripora — Compare. Discover. Travel.</p>
+</footer>
+
+<script>
+    const params = new URLSearchParams(window.location.search);
+
+    const from = params.get("from") || "Malmö";
+    const to = params.get("to") || "Antalya";
+    const departure = params.get("departure") || "";
+    const returnDate = params.get("returnDate") || "";
+
+    document.getElementById("destination-title").textContent =
+        from + " → " + to;
+
+    document.getElementById("hero-info").textContent =
+        "عرض سفر من " + from + " إلى " + to;
+
+    document.getElementById("from-city").textContent = from;
+    document.getElementById("to-city").textContent = to;
+
+    if (departure) {
+        document.getElementById("departure-date").textContent = departure;
+    }
+
+    if (returnDate) {
+        document.getElementById("return-date").textContent = returnDate;
+    }
+</script>
+
+</body>
+</html>
